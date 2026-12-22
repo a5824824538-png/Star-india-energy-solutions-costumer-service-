@@ -1,0 +1,12 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Starindiaenergysolutions costumerservice",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Starindiaenergysolutionscostumerservice",
+  "start_url": "/",
+  "theme_color": "#ffffff",
+  "id": "Starindiaenergysolutionsforcostumer"
+}
